@@ -1,10 +1,11 @@
 # Payload- Versus Target-Driven Pharmacovigilance and FDA Boxed Warning Alignment of Antibody-Drug Conjugates Across Oncology
 
 [![Verified Reproducible](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24946950.svg)](https://doi.org/10.5281/zenodo.24946950)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey, Independent Researcher ([ORCID: 0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
-**Date:** December 7, 2026  
+**Date:** December 7, 2026 | **DOI:** [10.5281/zenodo.24946950](https://doi.org/10.5281/zenodo.24946950)  
 
 ---
 

@@ -3,7 +3,7 @@
 **Author:** Jacob M. Bailey, Independent Researcher  
 **ORCID:** [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)  
 **Correspondence:** jacob.michael.bailey@gmail.com  
-**Date:** December 7, 2026  
+**Date:** December 7, 2026 | **DOI:** [10.5281/zenodo.24946950](https://doi.org/10.5281/zenodo.24946950)  
 **Repository:** [https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance)  
 
 ---
