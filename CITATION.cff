@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data, scripts, or analyses, please cite this work as below."
+title: "Payload- Versus Target-Driven Pharmacovigilance and FDA Boxed Warning Alignment of Antibody-Drug Conjugates Across Oncology"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: "MIT"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+repository-code: "https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance"
+keywords:
+  - antibody-drug conjugates
+  - pharmacovigilance
+  - interstitial lung disease
+  - ClinicalTrials.gov
+  - Open Targets FAERS
+  - DailyMed SPL
+  - FDA Boxed Warnings
