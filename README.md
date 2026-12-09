@@ -1,5 +1,7 @@
 # Payload- Versus Target-Driven Pharmacovigilance and FDA Boxed Warning Alignment of Antibody-Drug Conjugates Across Oncology
 
+Not yet passed internal AI review.
+
 [![Verified Reproducible](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24946950.svg)](https://doi.org/10.5281/zenodo.24946950)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
