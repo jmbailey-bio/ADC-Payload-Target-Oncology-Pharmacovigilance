@@ -2,7 +2,7 @@
 
 Not yet passed internal AI review.
 
-[![Verified Reproducible](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ADC-Payload-Target-Oncology-Pharmacovigilance/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24946950.svg)](https://doi.org/10.5281/zenodo.24946950)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -13,7 +13,7 @@ Not yet passed internal AI review.
 
 ## Overview
 
-This repository provides a reproducible four-pillar translational pharmacovigilance study dissecting **payload-driven versus antigen-target-driven toxicity** across all **10 FDA-approved oncology antibody-drug conjugates (ADCs)** spanning three cytotoxic payload classes (topoisomerase-I inhibitors DXd and SN-38; auristatins MMAE and MMAF; maytansinoids DM1 and DM4) and eight antigen targets (HER2, TROP2, Nectin-4, Tissue Factor, CD79b, CD30, BCMA, and FR-alpha):
+This repository provides a four-pillar translational pharmacovigilance study dissecting **payload-driven versus antigen-target-driven toxicity** across all **10 FDA-approved oncology antibody-drug conjugates (ADCs)** spanning three cytotoxic payload classes (topoisomerase-I inhibitors DXd and SN-38; auristatins MMAE and MMAF; maytansinoids DM1 and DM4) and eight antigen targets (HER2, TROP2, Nectin-4, Tissue Factor, CD79b, CD30, BCMA, and FR-alpha):
 
 1. **Pillar 1 — ClinicalTrials.gov API v2 Phase 3 RCT Synthesis (`ctgov_adc_safety_analysis.py`, Tables 1–2):** 32 posted Phase 3 randomized controlled trials (`N = 18,144` safety-evaluable patients; 26 balanced ~1:1 and 6 unbalanced ~2:1) partitioned into non-overlapping primary strata with zero shared comparator arms (direct same-target head-to-head DESTINY-Breast03 plus five payload strata and confounder-controlled sensitivities, including an exploratory KEYNOTE-905 Arm C vs. Arm B surgery-alone sensitivity and TROP2/SN-38 sacituzumab govitecan ocular negative control). Separately analyzes serious (`seriousEvents`) and non-serious (`otherEvents`) events across MedDRA allowlists audited against 1,559 unique raw (1,312 lowercased) SAE terms and 697 unique raw (592 lowercased) OtherAE terms, with `[LB, UB]` patient-overlap bounds and tri-estimator odds ratios (Yusuf–Peto, Mantel–Haenszel, DerSimonian–Laird).
 2. **Pillar 2 — Open Targets Platform v4 FAERS Disproportionality & Entity-Resolution Audit (`opentargets_adc_faers_analysis.py`, Table 3):** Full paginated extraction of 240 significant FAERS preferred-term signals across the 10 approved ADCs plus 8 matched antibody/sibling comparators (304 total rows), deterministic decomposition of disease-progression confounding versus organ toxicity (with tumour lysis syndrome classified under systemic organ toxicity), and live detection of six flagged ChEMBL synonym/trade-name collisions across four drug clusters.
